@@ -3,49 +3,119 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Fever Kitchen: Restaurant game is a casual cooking game about preparing dishes, serving guests, and upgrading a sunny Mediterranean kitchen.">
-  <link rel="icon" type="image/png" href="assets/app-icon.png">
-  <title>Fever Kitchen: Restaurant game</title>
+  <meta name="description" content="Match 3 Puzzle: Polar Paws is an Android game with polar animals, ice locks, and 91 levels along a snowy trail.">
+  <meta name="theme-color" content="#07142e">
+  <link rel="icon" href="assets/polar-match-icon.png">
+  <link rel="preload" href="assets/polar/aurora.webp" as="image">
+  <title>Match 3 Puzzle: Polar Paws</title>
   <link rel="stylesheet" href="site.css">
+  <script src="showcase.js" defer></script>
 </head>
-<body>
+<body class="home-page">
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="topbar">
-    <nav class="nav wrap" aria-label="Primary navigation">
-      <a class="brand" href="index.html"><img class="brand-icon" src="assets/app-icon.png" alt="Mediterranean restaurant logo"><span>Fever Kitchen</span></a>
-      <div class="nav-links"><a href="#play">How it plays</a><a href="#screens">Screenshots</a><a href="privacy.html">Privacy</a></div>
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-current="page"><img class="brand-icon" src="assets/polar-match-icon.png" width="40" height="40" alt=""><span>Match 3 Puzzle: Polar Paws</span></a>
+      <div class="nav-links">
+        <a href="#play">How to play</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="privacy.html">Privacy</a>
+      </div>
     </nav>
   </header>
-  <main>
-    <section class="hero" id="play">
-      <div class="hero-grid wrap">
-        <div>
-          <div class="eyebrow">A cozy Mediterranean cooking game</div>
-          <h1>Cook fresh.<br>Serve with heart.</h1>
-          <p class="lede">Fever Kitchen: Restaurant game puts you behind the counter. Prepare ingredients, cook orders, serve hungry guests, earn coins, and improve your kitchen one level at a time.</p>
-          <div class="actions"><a class="button primary" href="#screens">See the game</a><a class="button secondary" href="privacy.html">Read privacy policy</a></div>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">Match 3 Puzzle: <span>Polar Paws</span></h1>
+          <p class="lede">Swap polar animals, break through ice, and solve 91 puzzles along a snowy mountain trail.</p>
+          <div class="actions">
+            <a class="button primary" href="#screenshots">See the game</a>
+            <a class="button secondary" href="#play">How to play</a>
+          </div>
         </div>
-        <img class="hero-shot" src="assets/level-1.png" alt="Fever Kitchen restaurant level with a Mediterranean kitchen">
+        <div class="hero-preview">
+          <div class="phone-frame">
+            <img src="assets/polar/phone/02-gameplay.webp" width="720" height="1600" alt="Polar Match level 3 showing animal tiles, ice locks, and the move counter" fetchpriority="high">
+          </div>
+          <img class="hero-tile tile-one" src="assets/polar/animal-01.webp" width="100" height="100" alt="">
+          <img class="hero-tile tile-two" src="assets/polar/animal-02.webp" width="82" height="82" alt="">
+        </div>
       </div>
     </section>
-    <section>
+
+    <section id="play" class="play-section section-pad">
+      <div class="wrap play-grid">
+        <div class="play-copy">
+          <h2>Follow the ice trail</h2>
+          <p class="section-intro">Every board has its own goal. Check the ice locks and your remaining moves before choosing your next swap.</p>
+          <ul class="play-list">
+            <li>
+              <img src="assets/polar/animal-03.webp" width="60" height="60" alt="" loading="lazy">
+              <div><h3>Match three animals</h3><p>Swap neighboring tiles to line up three or more identical animals.</p></div>
+            </li>
+            <li>
+              <img src="assets/polar/ice-lock.webp" width="60" height="60" alt="" loading="lazy">
+              <div><h3>Break through ice</h3><p>Make matches around locked cells and use special pieces to clear rows, columns, or areas.</p></div>
+            </li>
+            <li>
+              <img src="assets/polar/sticker.webp" width="60" height="60" alt="" loading="lazy">
+              <div><h3>Fill the sticker album</h3><p>Earn stars and reach level milestones to unlock new stickers.</p></div>
+            </li>
+          </ul>
+        </div>
+        <figure class="trail-art">
+          <img src="assets/polar/ice-trail.webp" width="820" height="1230" alt="Snowy mountain trail winding through the Polar Match world" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <section id="screenshots" class="screens-section section-pad">
       <div class="wrap">
-        <div class="section-head"><div class="eyebrow">The cooking loop</div><h2>Simple steps, satisfying service.</h2><p>Each level asks you to read orders, prepare the right ingredients, manage cooking time, and deliver plates before guests lose patience.</p></div>
-        <div class="feature-grid">
-          <article class="feature"><img class="icon" src="assets/food-tomato.png" alt="Tomato dish"><h3>Prepare ingredients</h3><p>Choose ingredients such as tomatoes, meat, vegetables, sauces, and drinks for each order.</p></article>
-          <article class="feature"><img class="icon" src="assets/food-meat.png" alt="Cooked meat dish"><h3>Cook with timing</h3><p>Use the grill and cooking stations carefully: serve dishes at the right moment and avoid burning them.</p></article>
-          <article class="feature"><img class="icon" src="assets/food-drink.png" alt="Fresh drink"><h3>Serve and upgrade</h3><p>Complete orders to earn coins, keep a service streak, and unlock more stations and recipes.</p></article>
+        <div class="section-head">
+          <h2>Game screenshots</h2>
+          <p class="section-intro">Explore the map, puzzle board, shop, and sticker album on phones and tablets.</p>
         </div>
+        <div class="gallery-switch" aria-label="Screenshot device" data-gallery-switch hidden>
+          <button type="button" aria-pressed="true" data-device="phone" aria-controls="shots-phone">Phone</button>
+          <button type="button" aria-pressed="false" data-device="tablet-7" aria-controls="shots-tablet-7">7-inch tablet</button>
+          <button type="button" aria-pressed="false" data-device="tablet-10" aria-controls="shots-tablet-10">10-inch tablet</button>
+        </div>
+        <section id="shots-phone" class="gallery-panel" data-gallery="phone" aria-label="Phone screenshots">
+          <h3 class="gallery-device">Phone</h3>
+          <div class="gallery-grid">
+            <figure><a href="assets/polar/phone/01-map.webp" aria-label="Open ice trail screenshot for phone"><img src="assets/polar/phone/01-map.webp" width="720" height="1600" alt="Snowy level map with unlocked stages" loading="lazy"></a><figcaption>Ice trail</figcaption></figure>
+            <figure><a href="assets/polar/phone/02-gameplay.webp" aria-label="Open puzzle board screenshot for phone"><img src="assets/polar/phone/02-gameplay.webp" width="720" height="1600" alt="Level 3 puzzle board with polar animals and locked cells" loading="lazy"></a><figcaption>Puzzle board</figcaption></figure>
+            <figure><a href="assets/polar/phone/03-shop.webp" aria-label="Open power-ups screenshot for phone"><img src="assets/polar/phone/03-shop.webp" width="720" height="1600" alt="Shop with the play pass and puzzle tools" loading="lazy"></a><figcaption>Power-ups</figcaption></figure>
+            <figure><a href="assets/polar/phone/04-stickers.webp" aria-label="Open sticker album screenshot for phone"><img src="assets/polar/phone/04-stickers.webp" width="720" height="1600" alt="Sticker album with collectible polar stamps" loading="lazy"></a><figcaption>Sticker album</figcaption></figure>
+          </div>
+        </section>
+        <section id="shots-tablet-7" class="gallery-panel" data-gallery="tablet-7" aria-label="7-inch tablet screenshots">
+          <h3 class="gallery-device">7-inch tablet</h3>
+          <div class="gallery-grid">
+            <figure><a href="assets/polar/tablet-7/01-map.webp" aria-label="Open ice trail screenshot for 7-inch tablet"><img src="assets/polar/tablet-7/01-map.webp" width="720" height="1280" alt="Snowy level map with unlocked stages" loading="lazy"></a><figcaption>Ice trail</figcaption></figure>
+            <figure><a href="assets/polar/tablet-7/02-gameplay.webp" aria-label="Open puzzle board screenshot for 7-inch tablet"><img src="assets/polar/tablet-7/02-gameplay.webp" width="720" height="1280" alt="Level 3 puzzle board with polar animals and locked cells" loading="lazy"></a><figcaption>Puzzle board</figcaption></figure>
+            <figure><a href="assets/polar/tablet-7/03-shop.webp" aria-label="Open power-ups screenshot for 7-inch tablet"><img src="assets/polar/tablet-7/03-shop.webp" width="720" height="1280" alt="Shop with the play pass and puzzle tools" loading="lazy"></a><figcaption>Power-ups</figcaption></figure>
+            <figure><a href="assets/polar/tablet-7/04-stickers.webp" aria-label="Open sticker album screenshot for 7-inch tablet"><img src="assets/polar/tablet-7/04-stickers.webp" width="720" height="1280" alt="Sticker album with collectible polar stamps" loading="lazy"></a><figcaption>Sticker album</figcaption></figure>
+          </div>
+        </section>
+        <section id="shots-tablet-10" class="gallery-panel" data-gallery="tablet-10" aria-label="10-inch tablet screenshots">
+          <h3 class="gallery-device">10-inch tablet</h3>
+          <div class="gallery-grid">
+            <figure><a href="assets/polar/tablet-10/01-map.webp" aria-label="Open ice trail screenshot for 10-inch tablet"><img src="assets/polar/tablet-10/01-map.webp" width="720" height="1152" alt="Snowy level map with unlocked stages" loading="lazy"></a><figcaption>Ice trail</figcaption></figure>
+            <figure><a href="assets/polar/tablet-10/02-gameplay.webp" aria-label="Open puzzle board screenshot for 10-inch tablet"><img src="assets/polar/tablet-10/02-gameplay.webp" width="720" height="1152" alt="Level 3 puzzle board with polar animals and locked cells" loading="lazy"></a><figcaption>Puzzle board</figcaption></figure>
+            <figure><a href="assets/polar/tablet-10/03-shop.webp" aria-label="Open power-ups screenshot for 10-inch tablet"><img src="assets/polar/tablet-10/03-shop.webp" width="720" height="1152" alt="Shop with the play pass and puzzle tools" loading="lazy"></a><figcaption>Power-ups</figcaption></figure>
+            <figure><a href="assets/polar/tablet-10/04-stickers.webp" aria-label="Open sticker album screenshot for 10-inch tablet"><img src="assets/polar/tablet-10/04-stickers.webp" width="720" height="1152" alt="Sticker album with collectible polar stamps" loading="lazy"></a><figcaption>Sticker album</figcaption></figure>
+          </div>
+        </section>
       </div>
-    </section>
-    <section class="gallery" id="screens">
-      <div class="wrap"><div class="section-head"><div class="eyebrow">In the kitchen</div><h2>Real cooking moments.</h2><p>Explore the restaurant, prepare orders, and build a warmer, busier kitchen through the levels.</p></div>
-        <div class="shots"><img src="assets/level-2.png" alt="Fever Kitchen cooking station by the sea"><img src="assets/level-4.png" alt="Fever Kitchen restaurant upgrade screen"><img src="assets/level-7.png" alt="Fever Kitchen completed order and rewards"></div>
-      </div>
-    </section>
-    <section>
-      <div class="wrap privacy-callout"><div><div class="eyebrow">Privacy by design</div><h2>Enjoy the kitchen at your pace.</h2><p>The game stores progress locally and does not require an account. See the full policy for the exact data and network scope.</p></div><a class="button primary" href="privacy.html">Privacy policy</a></div>
     </section>
   </main>
-  <footer><div class="wrap">© 2026 Fever Kitchen: Restaurant game · <a href="privacy.html">Privacy policy</a></div></footer>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>© 2026 Match 3 Puzzle: Polar Paws</span>
+      <a href="privacy.html">Privacy policy</a>
+    </div>
+  </footer>
 </body>
 </html>
